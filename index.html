@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Wisdom Hub</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body class="font-sans bg-[#f8fafc]">
+    <main
+      class="main w-full py-[50px] min-h-screen flex items-center justify-center"
+    >
+      <div class="max-w-7xl w-full px-5 mx-auto">
+        <div class="parent flex justify-between items-center gap-10 w-full">
+          <div
+            class="flex-1 py-[30px] px-5 rounded-xl bg-white text-center shadow-[0_4px_12px_rgba(0,0,0,0.08)]"
+            id="card"
+          >
+            <h1 class="text-3xl font-bold text-[#1e293b] mb-5" id="title">
+              Daily Wisdom Hub
+            </h1>
+            <div class="flex flex-col items-center justify-center gap-[15px]">
+              <p class="text-5xl font-extrabold text-[#0f172a]" id="advice-id">
+                0
+              </p>
+
+              <blockquote
+                class="text-lg leading-[1.6] text-[#475569] italic"
+                id="advice-text"
+              >
+                "The only true wisdom is in knowing you know nothing."
+              </blockquote>
+              <p
+                class="text-lg leading-[1.7] text-[#334155] hidden"
+                id="translated-text"
+                dir="rtl"
+              ></p>
+
+              <div
+                class="flex items-center justify-center gap-5 mt-5 mb-5 flex-wrap"
+              >
+                <button
+                  type="button"
+                  class="min-w-36 py-3 px-6 border-none bg-[#1b3b86] text-white text-base font-semibold active:scale-[0.98] rounded-lg cursor-pointer hover:bg-[#334155] transition-all duration-200"
+                  id="copy-advice-btn"
+                >
+                  Copy Wisdom
+                </button>
+
+                <button
+                  type="button"
+                  class="min-w-36 py-3 px-6 border-none bg-[#1b3b86] text-white text-base font-semibold active:scale-[0.98] rounded-lg cursor-pointer hover:bg-[#334155] transition-all duration-200"
+                  id="get-advice-btn"
+                >
+                  Get Wisdom
+                </button>
+
+                <button
+                  type="button"
+                  class="min-w-36 py-3 px-6 border-none bg-[#1b3b86] text-white text-base font-semibold active:scale-[0.98] rounded-lg cursor-pointer hover:bg-[#334155] transition-all duration-200"
+                  id="translate-advice-btn"
+                >
+                  Translate Wisdom
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="said w-xs bg-white rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.08)] p-5 flex flex-col gap-2.5"
+            id="said"
+          >
+            <div
+              class="background w-full border border-[#e5e7eb] p-5 rounded-xl flex flex-col gap-2.5 bg-[#f8fafc] shadow-[0_4px_12px_rgba(0,0,0,0.08)]"
+            >
+              <p>Background color</p>
+              <ul
+                class="grid grid-cols-5 justify-items-center gap-2.5 *:size-10 *:rounded-full *:cursor-pointer *:border *:border-[#e5e7eb] *:shadow-[0_4px_12px_rgba(0,0,0,0.08)]"
+              >
+                <li data-color="#f44336"></li>
+                <li data-color="#000000"></li>
+                <li data-color="#9c27b0"></li>
+                <li data-color="#673ab7"></li>
+                <li data-color="#009688"></li>
+                <li data-color="#ffffff"></li>
+                <li data-color="#8bc34a"></li>
+                <li data-color="#cddc39"></li>
+                <li data-color="#795548"></li>
+                <li data-color="#4caf50"></li>
+              </ul>
+            </div>
+            <div
+              class="colors w-full border border-[#e5e7eb] p-5 rounded-xl flex flex-col gap-2.5 bg-[#f8fafc] shadow-[0_4px_12px_rgba(0,0,0,0.08)]"
+            >
+              <p>Text color</p>
+              <ul
+                class="grid grid-cols-5 justify-items-center gap-2.5 *:size-10 *:rounded-full *:cursor-pointer *:border *:border-[#e5e7eb] *:shadow-[0_4px_12px_rgba(0,0,0,0.08)]"
+              >
+                <li data-color="#9e9e9e"></li>
+                <li data-color="#e91e63"></li>
+                <li data-color="#9c27b0"></li>
+                <li data-color="#673ab7"></li>
+                <li data-color="#009688"></li>
+                <li data-color="#4caf50"></li>
+                <li data-color="#8bc34a"></li>
+                <li data-color="#cddc39"></li>
+                <li data-color="#000000"></li>
+                <li data-color="#ffffff"></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .main {
+    padding: 30px 0;
+  }
+
+  .main .parent {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .main .parent .said {
+    width: 100%;
+  }
+}
