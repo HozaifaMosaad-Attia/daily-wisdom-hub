@@ -12,4 +12,15 @@
   .main .parent .said {
     width: 100%;
   }
+
+  /* Buttons stack with equal width, so "Revert" never sits alone */
+  .main .actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .main .actions button {
+    width: 100%;
+    max-width: 320px;
+  }
 }
